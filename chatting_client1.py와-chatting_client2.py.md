@@ -1,0 +1,1 @@
+서버를 구동시킨 후 두 명의 사용자가 각각 chatting_client1.py와 chatting_clinet2.py를 실행시켜 채팅을 할 수 있다. 한 명은 Homles, 다른 한 명은 Watson이라는 이름으로 채팅을 할 수 있다.
